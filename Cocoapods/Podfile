@@ -1,9 +1,14 @@
+# Legacy CocoaPods setup of the demo app. The main project (repository root) uses
+# Swift Package Manager; see the README. This project shares the app sources in ../demo-app.
+
 source 'https://cdn.cocoapods.org/'
 source 'https://github.com/x3mads/podspecs.git'
 
 platform :ios, '16.6'
 use_frameworks!
 install! 'cocoapods'
+
+project 'demo-app.xcodeproj'
 
 target 'demo-app' do
   ### Note: Use the picker to select your dependencies https://docs.loomit.x3mads.com/docs/sdk/ios/#choose-mediators-and-networks

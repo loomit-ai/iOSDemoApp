@@ -1,0 +1,285 @@
+{
+  "originHash" : "37e99b99206b6b9095f44cb457b9019db50e0b410b00f690310b0754a7fd4f05",
+  "pins" : [
+    {
+      "identity" : "applovin-max-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package.git",
+      "state" : {
+        "revision" : "ddf923e9b9de295d1c2425053cf14b32735246a8",
+        "version" : "13.7.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-chartboost",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Chartboost.git",
+      "state" : {
+        "revision" : "deec51a865bb84c82c1a5b78abd5c214af787620",
+        "version" : "9140200.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-fyber",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Fyber.git",
+      "state" : {
+        "revision" : "8a08f20d304c505b43ef4420688600843471787b",
+        "version" : "8041001.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-google",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Google.git",
+      "state" : {
+        "revision" : "2c7cd49365e2dd16da7b37592e540cd056ed9267",
+        "version" : "13130000.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-googleadsmanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-GoogleAdsManager.git",
+      "state" : {
+        "revision" : "b167e02121ab4c9f0412692f283d27087ad56e13",
+        "version" : "13130000.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-liftoff",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-Liftoff.git",
+      "state" : {
+        "revision" : "0db3966ab02a926b1eb973b1be8c2c2aac52df4a",
+        "version" : "7080000.0.0"
+      }
+    },
+    {
+      "identity" : "applovin-max-swift-package-unityads",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AppLovin/AppLovin-MAX-Swift-Package-UnityAds.git",
+      "state" : {
+        "revision" : "0e801f48de8482b869fbfb30522205d7d6be7e6d",
+        "version" : "4220000.0.0"
+      }
+    },
+    {
+      "identity" : "chartboost-monetization-ios-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ChartBoost/chartboost-monetization-ios-sdk.git",
+      "state" : {
+        "revision" : "d2a881de21d2ab31256709fb39732ae1713e0942",
+        "version" : "9.14.2"
+      }
+    },
+    {
+      "identity" : "dtexchangesdk-ios-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/inner-active/DTExchangeSDK-iOS-SPM.git",
+      "state" : {
+        "revision" : "14a6792285a47ebbe236c75418fa4782307da470",
+        "version" : "8.4.10"
+      }
+    },
+    {
+      "identity" : "levelplay-admob-adapter-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ironsource-mobile/LevelPlay-AdMob-Adapter-Swift-Package.git",
+      "state" : {
+        "revision" : "3b086022e1873f210e4770c61542772cd977d61c",
+        "version" : "5.20.0"
+      }
+    },
+    {
+      "identity" : "levelplay-fyber-adapter-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ironsource-mobile/LevelPlay-Fyber-Adapter-Swift-Package.git",
+      "state" : {
+        "revision" : "bdf5359fce3f5f2e6a17cd3a51faadbf2277bde8",
+        "version" : "5.12.0"
+      }
+    },
+    {
+      "identity" : "levelplay-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ironsource-mobile/LevelPlay-Swift-Package.git",
+      "state" : {
+        "revision" : "c5dc798c3db4ee94f2c0c69fe6777be20ed795b5",
+        "version" : "9.8.0"
+      }
+    },
+    {
+      "identity" : "levelplay-unityads-adapter-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ironsource-mobile/LevelPlay-UnityAds-Adapter-Swift-Package.git",
+      "state" : {
+        "revision" : "3bd84f6e5445e7a1dc79ed95946d0f23710345b6",
+        "version" : "5.14.0"
+      }
+    },
+    {
+      "identity" : "levelplay-vungle-adapter-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ironsource-mobile/LevelPlay-Vungle-Adapter-Swift-Package.git",
+      "state" : {
+        "revision" : "d520bba473239829d10cfda0f43807b6700df4bf",
+        "version" : "5.17.0"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-google-mobile-ads",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-mobile-ads.git",
+      "state" : {
+        "revision" : "1e305d74a0edcc8d74f7f2cae7a267e36d722ca2",
+        "version" : "13.13.0"
+      }
+    },
+    {
+      "identity" : "swift-package-manager-google-user-messaging-platform",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git",
+      "state" : {
+        "revision" : "13b248eaa73b7826f0efb1bcf455e251d65ecb1b",
+        "version" : "3.1.0"
+      }
+    },
+    {
+      "identity" : "unity-ad-quality-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/ironsource-mobile/Unity-Ad-Quality-Swift-Package",
+      "state" : {
+        "revision" : "0300efe4c5d633f0496a4dd772e9cdbb0130847c",
+        "version" : "9.12.1"
+      }
+    },
+    {
+      "identity" : "unity-ads-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Unity-Technologies/Unity-Ads-Swift-Package.git",
+      "state" : {
+        "revision" : "0e6a0bb207582a954de5d076a20c28d9d5d0686f",
+        "version" : "4.22.0"
+      }
+    },
+    {
+      "identity" : "vungleadssdk-swiftpackagemanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git",
+      "state" : {
+        "revision" : "12cc48e6d8145948a61cbc43dc9ea8fac6faf458",
+        "version" : "7.8.0"
+      }
+    },
+    {
+      "identity" : "xmediator-applovin-max-ironsource-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-applovin-max-ironsource-swift-package.git",
+      "state" : {
+        "revision" : "8eafc8561a910f1efeac5be422f530cf263a5f2e",
+        "version" : "908000000.0.0"
+      }
+    },
+    {
+      "identity" : "xmediator-applovin-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-applovin-swift-package.git",
+      "state" : {
+        "revision" : "9b64ff9f2bf0ba7d462f49c837089293669f065a",
+        "version" : "13.7.1"
+      }
+    },
+    {
+      "identity" : "xmediator-chartboost-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-chartboost-swift-package.git",
+      "state" : {
+        "revision" : "75886a3ddb0fd7666fe99fc4659e7c0643ab56a0",
+        "version" : "9.14.200"
+      }
+    },
+    {
+      "identity" : "xmediator-fyber-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-fyber-swift-package.git",
+      "state" : {
+        "revision" : "d942a64d6ffd6802a1f4b5de73aadf8f1ff088ad",
+        "version" : "8.4.1000"
+      }
+    },
+    {
+      "identity" : "xmediator-google-ump-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-google-ump-swift-package.git",
+      "state" : {
+        "revision" : "f3d7d7b48cf9dabb91e3068f05562e818fcd28c6",
+        "version" : "3.1.1"
+      }
+    },
+    {
+      "identity" : "xmediator-googleads-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-googleads-swift-package.git",
+      "state" : {
+        "revision" : "d0afaa2db05e5e3a4842f7dc94632883e8012c8a",
+        "version" : "13.13.0"
+      }
+    },
+    {
+      "identity" : "xmediator-ironsource-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-ironsource-swift-package.git",
+      "state" : {
+        "revision" : "d4cf63c9e389191a8af4426fa989fa1259af759e",
+        "version" : "9.8.0"
+      }
+    },
+    {
+      "identity" : "xmediator-levelplay-applovin-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-levelplay-applovin-swift-package.git",
+      "state" : {
+        "revision" : "153bd796277914ae69ad3071ed6c3f48e9773704",
+        "version" : "5.10.0"
+      }
+    },
+    {
+      "identity" : "xmediator-levelplay-chartboost-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-levelplay-chartboost-swift-package.git",
+      "state" : {
+        "revision" : "4a0a6431e8d0ec53c3b9e94745eb46460ec3d781",
+        "version" : "5.10.0"
+      }
+    },
+    {
+      "identity" : "xmediator-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-swift-package.git",
+      "state" : {
+        "revision" : "27514dcdb3e403031d5206d5922fa0d84eeac08d",
+        "version" : "1.182.0"
+      }
+    },
+    {
+      "identity" : "xmediator-unity-ads-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-unity-ads-swift-package.git",
+      "state" : {
+        "revision" : "dc2a3926649509a1fe770050f2c1991d9be41391",
+        "version" : "4.22.0"
+      }
+    },
+    {
+      "identity" : "xmediator-vungle-swift-package",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/x3mads/xmediator-vungle-swift-package.git",
+      "state" : {
+        "revision" : "8db3bf5728f817cdf727f86a78c39af9d89dc6c8",
+        "version" : "7.8.0"
+      }
+    }
+  ],
+  "version" : 3
+}

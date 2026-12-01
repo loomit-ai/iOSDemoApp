@@ -16,8 +16,11 @@ xcuserdata/
 *.xcuserstate
 *.xcscmblueprint
 .DS_Store
+.build/
+.swiftpm/
 Pods/
 Podfile.lock
+.pod_dir
 report.xml
 fastlane/README.md
 *.mobileprovision
@@ -25,4 +28,3 @@ derived_data
 .idea/
 test_output/
 .ruby-version
-.pod_dir
